@@ -1,0 +1,21 @@
+{
+  "name": "iot-fastapi-react-platformio-dashboard",
+  "version": "2.0.0",
+  "private": true,
+  "description": "FastAPI, React, MySQL, MQTT, and PlatformIO dashboard for ESP32 predictive maintenance data.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config frontend/vite.config.js --host 0.0.0.0 --port 5173",
+    "build": "vite --config frontend/vite.config.js build",
+    "preview": "vite --config frontend/vite.config.js preview --host 0.0.0.0 --port 5173"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
